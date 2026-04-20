@@ -4,14 +4,51 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url("cats-bg.png");
+    background-image: url("bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
     font-family: "Pixelify Sans", sans-serif;
+}
+
+/* Pre Screen */
+#pre-container {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.pre-window {
+    width: min(90vw, 800px);
+    padding: 28px 24px;
+    border-radius: 18px;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #fff;
+}
+
+.pre-window h1 {
+    margin: 0 0 18px 0;
+}
+
+.pre-buttons {
+    justify-content: center;
 }
 
 /* Envelope Screen */
 #envelope-container {
     text-align: center;
     cursor:pointer;
+}
+
+#envelope-container > p {
+    color: #fff;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
 }
 
 @keyframes pulse {
@@ -38,6 +75,7 @@ body {
     inset: 0;
     justify-content: center;
     align-items: center;
+    background-image: url("letter-bg.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;

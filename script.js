@@ -1,8 +1,8 @@
 // Elements
 const envelope = document.getElementById("envelope-container");
 const letter = document.getElementById("letter-container");
-const noBtn = document.querySelector(".no-btn");
-const yesBtn = document.querySelector(".btn[alt='Yes']");
+const noBtn = document.getElementById("letter-no");
+const yesBtn = document.getElementById("letter-yes");
 
 const title = document.getElementById("letter-title");
 const ticketNote = document.getElementById("ticket-note");
@@ -38,7 +38,7 @@ noBtn.addEventListener("mouseover", () => {
     noBtn.style.transition = "transform 0.3s ease";
     noBtn.style.transform = `translate(${moveX}px, ${moveY}px)`;
 
-    if (noHoverCount > 2) {
+    if (noHoverCount >= 2) {
         letter.style.backgroundImage = 'url("no-hover-bg.png")';
     }
 });
